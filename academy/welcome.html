@@ -50,17 +50,22 @@ a{color:#2B4CFF}a:hover{color:#1F37C7}
 <p style="margin: 0; font-size: 19px; color: #3D4250">Thank you for completing your payment. If you haven't filled in your details yet, please do so below.</p>
 </div>
 </div>
-<form action="https://formspree.io/f/xdezaokd" method="POST" style="background: #FFFFFF; border: 1px solid #D6DCF5; border-radius: 24px; padding: clamp(20px, 4vw, 36px); display: flex; flex-wrap: wrap; gap: 16px">
+<form id="enrol-form" action="https://formspree.io/f/xdezaokd" method="POST" style="background: #FFFFFF; border: 1px solid #D6DCF5; border-radius: 24px; padding: clamp(20px, 4vw, 36px); display: flex; flex-wrap: wrap; gap: 16px">
 <input type="hidden" name="form" value="Academy enrolment">
 <input type="hidden" name="plan" value="Full payment" id="plan-field">
 <h2 style="flex: 1 1 100%; margin: 0 0 4px; font-size: 24px; font-weight: 800">Complete your enrolment</h2>
 <label for="w-name" style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Full name<input id="w-name" name="name" type="text" required="" style="font: 16px 'Plus Jakarta Sans', sans-serif; padding: 13px 14px; border: 1px solid #D6D9E0; border-radius: 12px"></label>
-<label for="w-email" style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Email used for payment<input id="w-email" name="email" type="email" required="" style="font: 16px 'Plus Jakarta Sans', sans-serif; padding: 13px 14px; border: 1px solid #D6D9E0; border-radius: 12px"></label>
-<label for="w-phone" style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Phone (WhatsApp)<input id="w-phone" name="phone" type="tel" style="font: 16px 'Plus Jakarta Sans', sans-serif; padding: 13px 14px; border: 1px solid #D6D9E0; border-radius: 12px"></label>
+<label for="w-phone" style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">WhatsApp number<input id="w-phone" name="phone" type="tel" required="" style="font: 16px 'Plus Jakarta Sans', sans-serif; padding: 13px 14px; border: 1px solid #D6D9E0; border-radius: 12px"></label>
+<label for="w-email" style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Email (optional)<input id="w-email" name="email" type="email" style="font: 16px 'Plus Jakarta Sans', sans-serif; padding: 13px 14px; border: 1px solid #D6D9E0; border-radius: 12px"></label>
 <label for="w-role" style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Job title and organization<input id="w-role" name="role" type="text" style="font: 16px 'Plus Jakarta Sans', sans-serif; padding: 13px 14px; border: 1px solid #D6D9E0; border-radius: 12px"></label>
-<label for="w-task" style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Which work task would you most like AI to help with?<textarea id="w-task" name="task" rows="3" style="font: 16px 'Plus Jakarta Sans', sans-serif; padding: 13px 14px; border: 1px solid #D6D9E0; border-radius: 12px"></textarea></label>
 <button type="submit" style="background: #FF6A3D; color: #12151F; border: 0; padding: 15px 28px; border-radius: 999px; font: 700 16px 'Plus Jakarta Sans', sans-serif; cursor: pointer">Complete enrolment</button>
 </form>
+<div id="enrol-success" hidden style="background: #FFFFFF; border: 2px solid #2B4CFF; border-radius: 24px; padding: clamp(20px, 4vw, 36px); flex-direction: column; gap: 10px">
+<h2 style="margin: 0 0 10px; font-size: 26px; font-weight: 800">Thank you, you're enrolled.</h2>
+<p style="margin: 0 0 10px; font-size: 17px; color: #3D4250">We've received your details. Look out for a WhatsApp message and welcome email from us within 12 hours. Taking you back to the Academy page in a few seconds…</p>
+<a href="/academy" style="font-weight: 700">Go to the Academy page now</a>
+</div>
+<div id="toast" role="status" aria-live="polite" style="position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #12151F; color: #FFFFFF; padding: 14px 22px; border-radius: 999px; font-weight: 600; font-size: 15px; box-shadow: 0 8px 24px rgba(0,0,0,.18); opacity: 0; transition: opacity .25s; pointer-events: none; z-index: 10">✓ Details received</div>
 <div style="display: flex; flex-direction: column; gap: 12px">
 <h2 style="margin: 0; font-size: 22px; font-weight: 800">What happens next</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
@@ -82,6 +87,14 @@ a{color:#2B4CFF}a:hover{color:#1F37C7}
 (function(){var p=new URLSearchParams(location.search).get('plan');if(['full','deposit','balance'].indexOf(p)<0)p='full';
 document.querySelectorAll('[data-plan]').forEach(function(el){el.hidden=el.getAttribute('data-plan')!==p});
 document.getElementById('plan-field').value={full:'Full payment',deposit:'Deposit (70%)',balance:'Balance (30%)'}[p];})();
+</script>
+<script>
+(function(){var f=document.getElementById('enrol-form');if(!f)return;
+f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Sending…';
+fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){if(!r.ok)throw 0;
+f.hidden=true;f.style.display='none';document.getElementById('enrol-success').hidden=false;var t=document.getElementById('toast');t.style.opacity=1;
+setTimeout(function(){t.style.opacity=0},3500);setTimeout(function(){location.href='/academy'},6000);})
+.catch(function(){b.disabled=false;b.textContent='Complete enrolment';alert('Sorry, something went wrong. Please try again or email dynatonconsult@gmail.com.');});});})();
 </script>
 </body>
 </html>
