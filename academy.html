@@ -18,6 +18,10 @@ a{color:#2B4CFF}a:hover{color:#1F37C7}
 @keyframes hot{0%,72%{border-color:#E4E2DC}76%,100%{border-color:#FF6A3D}}
 .tag{animation:tag 6s ease-in-out infinite}
 @keyframes tag{0%,74%{opacity:0;transform:translateY(6px)}80%,100%{opacity:1;transform:none}}
+.faq summary{list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary:hover{color:#2B4CFF}.faq summary:focus-visible{outline:3px solid #2B4CFF;outline-offset:2px;border-radius:8px}
+.pm{position:relative;flex:none;width:28px;height:28px;border-radius:50%;background:#EEF2FF}.pm:before,.pm:after{content:"";position:absolute;left:8px;top:13px;width:12px;height:2px;background:#2B4CFF}.pm:after{transform:rotate(90deg)}.faq[open] .pm:after{display:none}
+.paybar{display:none}
+@media (max-width:760px){.paybar{display:flex;position:sticky;bottom:0;z-index:5;align-items:center;justify-content:space-between;gap:12px;background:#FFFFFF;border-top:1px solid #D6DCF5;padding:12px 16px}}
 @media (prefers-reduced-motion:reduce){.scan,.hotrow,.tag{animation:none}.scan{top:138px}.hotrow{border-color:#FF6A3D}.tag{opacity:1}}
 </style>
 <style>html{scroll-behavior:smooth}</style>
@@ -37,21 +41,24 @@ a{color:#2B4CFF}a:hover{color:#1F37C7}
 </div>
 </header>
 
-<section style="background: linear-gradient(180deg, #FFFFFF 0%, #EEF2FF 100%); padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px)">
+<div>
+<section style="background: linear-gradient(180deg, #FFFFFF 0%, #EEF2FF 100%); padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(44px, 5vw, 72px); padding-bottom: clamp(44px, 5vw, 72px)">
 <div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-<p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">Dynaton Academy of Applied AI</p>
-<h1 style="margin: 0; font-size: clamp(40px, 5.4vw, 64px); line-height: 1.04; letter-spacing: -0.03em; font-weight: 800; text-wrap: balance">Get better at your own work with AI.</h1>
-<p style="margin: 0; font-size: 19px; color: #3D4250; max-width: 560px"><b style="color: #12151F; font-weight: 700">Applied AI for Professionals</b> is a 4-week live cohort for professionals in any field. You don't learn a new career, you learn to use AI as a force multiplier in the one you have.</p>
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">Dynaton Academy</p>
+<h1 style="margin: 0; font-size: clamp(40px, 5.4vw, 64px); line-height: 1.04; letter-spacing: -0.03em; font-weight: 800; text-wrap: balance">Applied AI for Professionals Course</h1>
+<p style="margin: 0; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; color: #2B4CFF">Unlock the power of AI in the work you do.</p>
+<p style="margin: 0; font-size: 19px; color: #3D4250; max-width: 560px">You use AI for emails and summaries, but your biggest tasks still take just as long. In 4 weeks, you'll find where AI can help you most and build a solution that works in your job.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 15px; font-weight: 600">
-<span style="background: #FFFFFF; border: 1px solid #D6DCF5; padding: 8px 14px; border-radius: 999px">Starts Saturday, January 30</span>
-<span style="background: #FFFFFF; border: 1px solid #D6DCF5; padding: 8px 14px; border-radius: 999px">4 weeks, live online</span>
-<span style="background: #FFFFFF; border: 1px solid #D6DCF5; padding: 8px 14px; border-radius: 999px">$100 / ₦150,000</span>
+<span style="background: #FFFFFF; border: 1px solid #D6DCF5; padding: 8px 14px; border-radius: 999px">Starts January 30th, 2027</span>
+<span style="background: #FFFFFF; border: 1px solid #D6DCF5; padding: 8px 14px; border-radius: 999px">4-week virtual class</span>
+<span style="background: #FFFFFF; border: 1px solid #D6DCF5; padding: 8px 14px; border-radius: 999px">₦150,000/$100, instalment available</span>
 </div>
 <div style="display: flex; gap: 12px; flex-wrap: wrap">
 <a href="#enrol" style="background: #FF6A3D; color: #12151F; padding: 16px 26px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 16px">Reserve your seat</a>
 <a href="#curriculum" style="border: 2px solid #12151F; color: #12151F; padding: 14px 24px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 16px">See the curriculum</a>
 </div>
+<p style="margin: 0; font-size: 16px; font-weight: 700; color: #C2410C">Register by January 25th. Limited spots.</p>
 </div>
 <div style="flex: 1 1 420px; min-width: 0; background: #F7F6F2; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><b style="font-size: 17px">Spot: a typical work week</b><span style="font-size: 13px; color: #5A6070">Example</span></div>
@@ -64,12 +71,12 @@ a{color:#2B4CFF}a:hover{color:#1F37C7}
 </div>
 </section>
 
-<section style="padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px)">
+<section style="padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(44px, 5vw, 72px); padding-bottom: clamp(44px, 5vw, 72px)">
 <div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px">
 <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">Who it's for</p>
-<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">You already use AI. This takes you further.</h2>
-<p style="margin: 0; font-size: 18px; color: #3D4250">For professionals who use tools like ChatGPT or Copilot for basics like summaries and emails, and want to go beyond that. Any field, any level. Nigeria first, open to anyone, anywhere.</p>
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">For professionals in any field.</h2>
+<p style="margin: 0; font-size: 18px; color: #3D4250">HR, finance, admin, operations, education, health and more. If you use tools like ChatGPT or Copilot for the basics and want to go beyond that, this is for you. Nigeria first, open to anyone, anywhere.</p>
 </div>
 <div style="flex: 1 1 420px; min-width: 0; background: #2B4CFF; color: #FFFFFF; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #DCE3FF">The idea</p>
@@ -79,17 +86,27 @@ a{color:#2B4CFF}a:hover{color:#1F37C7}
 </div>
 </section>
 
-<section style="background: #F7F6F2; padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px)">
-<div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 12px; max-width: 680px">
-<p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">The method</p>
-<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">Five steps you can apply to any task.</h2>
+<section style="background: #12151F; color: #FFFFFF; padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(44px, 5vw, 72px); padding-bottom: clamp(44px, 5vw, 72px)">
+<div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #FF8A63">What you leave with</p>
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">A working solution you start using right away.</h2>
+<div style="display: flex; flex-direction: column; gap: 12px; font-size: 17px; color: #E1E4EA">
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF6A3D; flex: none; margin-top: 8px"></span><span>A working AI-supported workflow for a real task in your job, ready to use from day one</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF6A3D; flex: none; margin-top: 8px"></span><span>Clear evidence of the value it adds: time saved, better quality, more capacity</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF6A3D; flex: none; margin-top: 8px"></span><span>A 5-step framework you can reuse on any task</span></div>
+<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF6A3D; flex: none; margin-top: 8px"></span><span>A certificate of completion</span></div>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px"><div style="flex: 1 1 190px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #C2410C">01</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Spot</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Find the bottlenecks in your work.</p></div><div style="flex: 1 1 190px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #2B4CFF">02</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Shape</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Define the solution and what "done" looks like.</p></div><div style="flex: 1 1 190px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #2B4CFF">03</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Select</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Choose the right AI tools, alone or combined.</p></div><div style="flex: 1 1 190px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #2B4CFF">04</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Build</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Put it in place responsibly, staying accountable.</p></div><div style="flex: 1 1 190px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #2B4CFF">05</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Show</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Measure and communicate the value.</p></div></div>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; background: #FFFFFF; color: #12151F; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px; border-top: 6px solid #FF6A3D">
+<div style="display: flex; align-items: center; gap: 10px"><svg height="28" width="22" viewBox="-20 -20 625 809" aria-hidden="true"><path d="M279 769Q199 769 136.0 731.0Q73 693 36.5 628.0Q0 563 0 484Q0 404 37.0 339.5Q74 275 137.0 237.0Q200 199 278 199Q338 199 385 221Q414 236 435 257V0H585V757H445V705Q420 733 383 748Q335 769 279 769ZM297 634Q338 634 369.0 615.0Q400 596 417.5 562.0Q435 528 435.0 484.0Q435 440 417.5 406.0Q400 372 369.0 353.0Q338 334 297.0 334.0Q256 334 223.5 353.5Q191 373 173.0 406.5Q155 440 155.0 484.0Q155 528 173.0 562.0Q191 596 223.5 615.0Q256 634 297 634Z" fill="#12151F"></path><circle cx="300" cy="484" r="72" fill="#FF6A3D"></circle></svg><b style="font-size: 15px">Certificate of completion</b></div>
+<h3 style="margin: 0; font-size: 24px; font-weight: 800">Applied AI for Professionals</h3>
+<p style="margin: 0; font-size: 15px; color: #3D4250">Awarded when you complete your capstone: a real AI-supported workflow, working in your job.</p>
+</div>
 </div>
 </section>
 
-<section id="curriculum" style="padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px)">
+<section id="curriculum" style="padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(44px, 5vw, 72px); padding-bottom: clamp(44px, 5vw, 72px)">
 <div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">The 4 weeks</p>
@@ -105,12 +122,30 @@ a{color:#2B4CFF}a:hover{color:#1F37C7}
 </div>
 </section>
 
-<section id="enrol" style="background: #EEF2FF; padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px)">
+<section style="padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: 0; padding-bottom: clamp(44px, 5vw, 72px)">
+<div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<img src="/segun-academy.jpg" alt="Segun Onilude" style="flex: 0 1 300px; min-width: 220px; width: 300px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px; background: #EEF2FF">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">Lead Facilitator</p>
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">Segun Onilude</h2>
+<p style="margin: 0; font-size: 18px; font-weight: 700">AI Strategy &amp; Implementation Specialist</p>
+<p style="margin: 0; font-size: 18px; color: #3D4250">Segun has led AI adoption for a large enterprise from end to end, and he is a sought-after international speaker on getting real value from AI at work. He teaches what he does every day.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 28px; margin: 8px 0"><div style="flex: 1 1 340px; min-width: 0; border-top: 2px solid #C9D3FF; padding-top: 12px; display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 18px; font-weight: 800">Speaks at conferences</h3><p style="margin: 0; font-size: 16px; color: #3D4250">To professionals across sectors, from education to healthcare.</p></div><div style="flex: 1 1 340px; min-width: 0; border-top: 2px solid #C9D3FF; padding-top: 12px; display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 18px; font-weight: 800">Delivers workshops</h3><p style="margin: 0; font-size: 16px; color: #3D4250">Hands-on sessions shaped around how each team works.</p></div><div style="flex: 1 1 340px; min-width: 0; border-top: 2px solid #C9D3FF; padding-top: 12px; display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 18px; font-weight: 800">Builds self-paced courses</h3><p style="margin: 0; font-size: 16px; color: #3D4250">Short, practical AI lessons that busy staff can finish.</p></div><div style="flex: 1 1 340px; min-width: 0; border-top: 2px solid #C9D3FF; padding-top: 12px; display: flex; flex-direction: column; gap: 4px"><h3 style="margin: 0; font-size: 18px; font-weight: 800">Leads AI adoption</h3><p style="margin: 0; font-size: 16px; color: #3D4250">Training, governance, and building AI tools that staff use.</p></div></div>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #2E3340">AWS Certified AI Practitioner</p>
+<a href="/#about" style="font-weight: 700; font-size: 16px">Read more about Dynaton</a>
+</div>
+</div>
+</section>
+<div class="paybar"><div style="display: flex; flex-direction: column; line-height: 1.3"><b style="font-size: 16px; font-weight: 800">₦150,000/$100</b><span style="font-size: 13px; color: #4A5060">Register by January 25th</span></div><a href="#enrol" style="background: #FF6A3D; color: #12151F; padding: 13px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 15px; white-space: nowrap">Reserve your seat</a></div>
+</div>
+
+<section id="enrol" style="background: #EEF2FF; padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(44px, 5vw, 72px); padding-bottom: clamp(44px, 5vw, 72px)">
 <div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 12px; max-width: 720px">
-<p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">January cohort · Starts Saturday, January 30, 2027</p>
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">January cohort · Starts January 30th, 2027</p>
 <h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">Choose how you'd like to pay</h2>
 <p style="margin: 0; font-size: 18px; color: #3D4250">Same course, same seat. Pay in one go, or spread it over two payments.</p>
+<p style="margin: 0; font-size: 16px; font-weight: 700; color: #C2410C">Register by January 25th. Limited spots.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
 <div style="flex: 1 1 380px; min-width: 0; background: #FFFFFF; border: 3px solid #2B4CFF; border-radius: 28px; padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 18px; position: relative">
@@ -136,51 +171,26 @@ a{color:#2B4CFF}a:hover{color:#1F37C7}
 </div>
 </section>
 
-<section style="background: #12151F; color: #FFFFFF; padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px)">
-<div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 15px; font-weight: 700; color: #FF8A63">What you leave with</p>
-<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">A working solution you start using right away.</h2>
-<div style="display: flex; flex-direction: column; gap: 12px; font-size: 17px; color: #E1E4EA">
-<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF6A3D; flex: none; margin-top: 8px"></span><span>A working AI-supported workflow for a real task in your job, ready to use from day one</span></div>
-<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF6A3D; flex: none; margin-top: 8px"></span><span>Clear evidence of the value it adds: time saved, better quality, more capacity</span></div>
-<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF6A3D; flex: none; margin-top: 8px"></span><span>A method you can apply to any task, now or later</span></div>
-<div style="display: flex; gap: 12px; align-items: flex-start"><span style="width: 10px; height: 10px; border-radius: 50%; background: #FF6A3D; flex: none; margin-top: 8px"></span><span>A certificate of completion</span></div>
+<section style="background: #F7F6F2; padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(44px, 5vw, 72px); padding-bottom: clamp(44px, 5vw, 72px)">
+<div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 680px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">The method</p>
+<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">Five steps you can apply to any task.</h2>
 </div>
-</div>
-<div style="flex: 1 1 360px; min-width: 0; background: #FFFFFF; color: #12151F; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px; border-top: 6px solid #FF6A3D">
-<div style="display: flex; align-items: center; gap: 10px"><svg height="28" width="22" viewBox="-20 -20 625 809" aria-hidden="true"><path d="M279 769Q199 769 136.0 731.0Q73 693 36.5 628.0Q0 563 0 484Q0 404 37.0 339.5Q74 275 137.0 237.0Q200 199 278 199Q338 199 385 221Q414 236 435 257V0H585V757H445V705Q420 733 383 748Q335 769 279 769ZM297 634Q338 634 369.0 615.0Q400 596 417.5 562.0Q435 528 435.0 484.0Q435 440 417.5 406.0Q400 372 369.0 353.0Q338 334 297.0 334.0Q256 334 223.5 353.5Q191 373 173.0 406.5Q155 440 155.0 484.0Q155 528 173.0 562.0Q191 596 223.5 615.0Q256 634 297 634Z" fill="#12151F"></path><circle cx="300" cy="484" r="72" fill="#FF6A3D"></circle></svg><b style="font-size: 15px">Certificate of completion</b></div>
-<h3 style="margin: 0; font-size: 24px; font-weight: 800">Applied AI for Professionals</h3>
-<p style="margin: 0; font-size: 15px; color: #3D4250">Awarded when you complete your capstone: a real AI-supported workflow, working in your job.</p>
-</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px"><div style="flex: 1 1 150px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #C2410C">01</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Spot</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Find the bottlenecks in your work.</p></div><div style="flex: 1 1 150px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #2B4CFF">02</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Shape</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Define the solution and what "done" looks like.</p></div><div style="flex: 1 1 150px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #2B4CFF">03</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Select</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Choose the right AI tools, alone or combined.</p></div><div style="flex: 1 1 150px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #2B4CFF">04</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Build</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Put it in place responsibly, staying accountable.</p></div><div style="flex: 1 1 150px; min-width: 0; background: #FFFFFF; border: 1px solid #E4E2DC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; font-weight: 700; color: #2B4CFF">05</span><h3 style="margin: 0; font-size: 22px; font-weight: 800">Show</h3><p style="margin: 0; font-size: 15px; color: #3D4250">Measure and communicate the value.</p></div></div>
 </div>
 </section>
 
-<section style="padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px)">
-<div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<img src="/segun.jpg" alt="Segun Onilude" style="flex: 0 1 300px; min-width: 220px; width: 300px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 28px; background: #EEF2FF">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<p style="margin: 0; font-size: 15px; font-weight: 700; color: #2B4CFF">Your facilitator</p>
-<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">Segun Onilude</h2>
-<p style="margin: 0; font-size: 18px; color: #3D4250">An AI Strategy &amp; Implementation Specialist who has built AI fluency, governance and solutions inside an organization, end to end. He trains and speaks to professionals across sectors, from education to healthcare.</p>
-<a href="/#about" style="font-weight: 700; font-size: 16px">Read more about Dynaton</a>
-</div>
+<section style="padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(44px, 5vw, 72px); padding-bottom: clamp(44px, 5vw, 72px)">
+<div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; gap: 28px 48px"><h2 style="flex: 1 1 280px; min-width: 0; margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">Questions</h2><div style="flex: 1 1 600px; min-width: 0; border-bottom: 1px solid #E4E2DC"><details class="faq" name="faq" open style="border-top: 1px solid #E4E2DC"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; font-size: 18px; font-weight: 700"><span>How much time will I need each week?</span><span class="pm" aria-hidden="true"></span></summary><p style="margin: 0; padding: 0 48px 22px 0; font-size: 16px; color: #3D4250">One 2-hour live session, plus 60 to 90 minutes of practice on your own work tasks.</p></details><details class="faq" name="faq" style="border-top: 1px solid #E4E2DC"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; font-size: 18px; font-weight: 700"><span>Can I pay in two parts?</span><span class="pm" aria-hidden="true"></span></summary><p style="margin: 0; padding: 0 48px 22px 0; font-size: 16px; color: #3D4250">Yes. Pay ₦105,000 ($70) now to reserve your seat, and the remaining ₦45,000 ($30) before the first class on January 30.</p></details><details class="faq" name="faq" style="border-top: 1px solid #E4E2DC"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; font-size: 18px; font-weight: 700"><span>What happens after I pay?</span><span class="pm" aria-hidden="true"></span></summary><p style="margin: 0; padding: 0 48px 22px 0; font-size: 16px; color: #3D4250">You fill in a short registration form, then we email you your class details.</p></details><details class="faq" name="faq" style="border-top: 1px solid #E4E2DC"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; font-size: 18px; font-weight: 700"><span>Can I get a refund?</span><span class="pm" aria-hidden="true"></span></summary><p style="margin: 0; padding: 0 48px 22px 0; font-size: 16px; color: #3D4250">Yes, a full refund if you withdraw before Week 1. If your plans change, you can move to the next cohort once, as long as you ask before Week 2.</p></details><details class="faq" name="faq" style="border-top: 1px solid #E4E2DC"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; font-size: 18px; font-weight: 700"><span>Do I need to be technical?</span><span class="pm" aria-hidden="true"></span></summary><p style="margin: 0; padding: 0 48px 22px 0; font-size: 16px; color: #3D4250">No. If you can use email and a browser, you can do this.</p></details><details class="faq" name="faq" style="border-top: 1px solid #E4E2DC"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; font-size: 18px; font-weight: 700"><span>What if I miss a session?</span><span class="pm" aria-hidden="true"></span></summary><p style="margin: 0; padding: 0 48px 22px 0; font-size: 16px; color: #3D4250">Recordings are shared with the cohort. You need 3 of the 4 live sessions for the certificate.</p></details><details class="faq" name="faq" style="border-top: 1px solid #E4E2DC"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; font-size: 18px; font-weight: 700"><span>Which tools will we use?</span><span class="pm" aria-hidden="true"></span></summary><p style="margin: 0; padding: 0 48px 22px 0; font-size: 16px; color: #3D4250">Mostly ones you already have, plus a few new ones, taught by category so you can keep up as tools change.</p></details><details class="faq" name="faq" style="border-top: 1px solid #E4E2DC"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; font-size: 18px; font-weight: 700"><span>Can I join from outside Nigeria?</span><span class="pm" aria-hidden="true"></span></summary><p style="margin: 0; padding: 0 48px 22px 0; font-size: 16px; color: #3D4250">Yes. Sessions are live online, and anyone can join.</p></details><details class="faq" name="faq" style="border-top: 1px solid #E4E2DC"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; cursor: pointer; font-size: 18px; font-weight: 700"><span>I still have a question. Who do I ask?</span><span class="pm" aria-hidden="true"></span></summary><p style="margin: 0; padding: 0 48px 22px 0; font-size: 16px; color: #3D4250">Email <a href="mailto:dynatonconsult@gmail.com" style="font-weight: 700">dynatonconsult@gmail.com</a> and we'll reply within 12 hours.</p></details></div></div>
 </div>
 </section>
-
-
 
 <section style="background: #2B4CFF; color: #FFFFFF; padding: 40px clamp(16px, 5vw, 64px)">
 <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
-<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Ready to start?</h2><p style="margin: 0; font-size: 17px; color: #E3E8FF">Pay in full, or 70% now and the rest before your first class.</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.01em">Ready to start?</h2><p style="margin: 0; font-size: 17px; color: #E3E8FF">Register by January 25th. Pay in full, or 70% now and the rest before your first class.</p></div>
 <a href="#enrol" style="background: #FF6A3D; color: #12151F; padding: 16px 28px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 17px">Choose how to pay</a>
-</div>
-</section>
-
-<section style="padding-left: clamp(16px, 5vw, 64px); padding-right: clamp(16px, 5vw, 64px); padding-top: clamp(56px, 7vw, 96px); padding-bottom: clamp(56px, 7vw, 96px)">
-<div style="max-width: 1200px; margin: 0 auto; width: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
-<h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 800">Questions</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 24px 40px"><div style="flex: 1 1 440px; min-width: 0; border-top: 1px solid #E4E2DC; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; font-weight: 700">Do I need to be technical?</h3><p style="margin: 0; font-size: 16px; color: #3D4250">No. If you can use email and a browser, you can do this.</p></div><div style="flex: 1 1 440px; min-width: 0; border-top: 1px solid #E4E2DC; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; font-weight: 700">What if I miss a session?</h3><p style="margin: 0; font-size: 16px; color: #3D4250">Recordings are shared with the cohort. You need 3 of the 4 live sessions for the certificate.</p></div><div style="flex: 1 1 440px; min-width: 0; border-top: 1px solid #E4E2DC; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; font-weight: 700">Which tools will we use?</h3><p style="margin: 0; font-size: 16px; color: #3D4250">Mostly ones you already have, plus a few new ones, taught by category so you can keep up as tools change.</p></div><div style="flex: 1 1 440px; min-width: 0; border-top: 1px solid #E4E2DC; padding-top: 20px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 18px; font-weight: 700">Can I join from outside Nigeria?</h3><p style="margin: 0; font-size: 16px; color: #3D4250">Yes. Sessions are live online, and anyone can join.</p></div></div>
 </div>
 </section>
 
